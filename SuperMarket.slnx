@@ -1,3 +1,8 @@
 <Solution>
-  <Project Path="SuperMarket/SuperMarket.csproj" />
+  <Project Path="src/SuperMarket.API/SuperMarket.API.csproj" />
+  <Project Path="src/SuperMarket.Application/SuperMarket.Application.csproj" />
+  <Project Path="src/SuperMarket.Domain/SuperMarket.Domain.csproj" />
+  <Project Path="src/SuperMarket.Infrastructure/SuperMarket.Infrastructure.csproj" />
+  <Project Path="tests/SuperMarket.IntegrationTests/SuperMarket.IntegrationTests.csproj" />
+  <Project Path="tests/SuperMarket.UnitTests/SuperMarket.UnitTests.csproj" />
 </Solution>
